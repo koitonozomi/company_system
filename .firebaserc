@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "my-app-6da18"
+  },
+  "targets": {
+    "my-app-6da18": {
+      "hosting": {
+        "portal": [
+          "my-app-6da18"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
